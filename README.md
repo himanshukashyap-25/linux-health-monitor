@@ -130,3 +130,45 @@ Himanshu Kashyap
 To demonstrate practical skills in Linux administration,
 Python automation, system monitoring, task scheduling,
 configuration management, and resource management.
+
+
+## Project Screenshots
+
+### System health monitoring and integrated execution
+
+![System monitoring output](screenshots/system_monitor.webp)
+
+### Top five memory-consuming processes
+
+![Process monitoring output](screenshots/process_monitor.webp)
+
+### Alert system test
+
+Warnings were intentionally triggered by temporarily lowering the thresholds during testing, not by overloading the system.
+
+![Simulated warning test](screenshots/alerts.webp)
+
+### Automated monitoring with Cron
+
+![Scheduled monitoring output](screenshots/cron_automation.webp)
+
+### Generated system health report
+
+![Health report output](screenshots/health_report.webp)
+
+## Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[Cron scheduler] --> B[run_monitor.sh]
+    B --> C[main.py]
+    C --> D[CPU, RAM and disk monitoring]
+    D --> E[Top five memory-consuming processes]
+    E --> F[Alert detection and logging]
+    G[JSON threshold settings] --> F
+    F --> H[Report cleanup]
+    H --> I[Health report generation]
+    F --> J[(System health log)]
+    J --> I
+```
+
