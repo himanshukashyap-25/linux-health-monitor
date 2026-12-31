@@ -1,0 +1,5 @@
+{
+    "cpu_threshold": 80,
+    "ram_threshold": 85,
+    "disk_threshold": 90
+}
